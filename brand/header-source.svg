@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="2304" viewBox="0 0 4096 2304"><defs>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B3A55"/><stop offset="1" stop-color="#141B2B"/></linearGradient>
+<linearGradient id="warm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC07A"/><stop offset="1" stop-color="#FF7A59"/></linearGradient>
+</defs>
+<rect width="4096" height="2304" fill="url(#ink)"/>
+<g transform="translate(2048.0 1152.0)">
+ <g transform="scale(2.2) translate(-823 -279)">
+  <path d="M200 370 V240 A88 88 0 0 1 288 152" fill="none" stroke="#F5EFE6" stroke-width="58" stroke-linecap="round"/>
+  <circle cx="370" cy="152" r="31" fill="url(#warm)"/>
+  <text x="470" y="330" font-family="Noto Sans, DejaVu Sans, sans-serif" font-weight="700" font-size="200" fill="#F5EFE6" letter-spacing="-4">rumadroid</text>
+  <text x="476" y="420" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="46" fill="#F5EFE6" fill-opacity="0.7">Calm Android apps that respect your attention</text>
+ </g>
+</g></svg>
